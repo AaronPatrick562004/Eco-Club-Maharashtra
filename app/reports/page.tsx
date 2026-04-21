@@ -38,7 +38,7 @@ export default function ReportsPage() {
             </div>
             <div>
               <h1 className="font-mono text-2xl font-bold text-foreground">
-                Reports & Analytics
+                Reports
               </h1>
               <p className="text-sm text-muted-foreground">
                 Comprehensive analytics for Eco-Club activities across Maharashtra

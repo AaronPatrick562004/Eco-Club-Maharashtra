@@ -26,17 +26,17 @@ export function Footer() {
             <ul className="mt-3 flex flex-col gap-2">
               <li>
                 <Link href="/dashboard" className="text-xs sm:text-sm text-gray-600 transition-colors hover:text-green-700">
-                  School Dashboard
+                  Dashboard
                 </Link>
               </li>
               <li>
                 <Link href="/admin" className="text-xs sm:text-sm text-gray-600 transition-colors hover:text-green-700">
-                  Admin Monitor
+                  Admin
                 </Link>
               </li>
               <li>
                 <Link href="/reports" className="text-xs sm:text-sm text-gray-600 transition-colors hover:text-green-700">
-                  Reports & Analytics
+                  Reports
                 </Link>
               </li>
             </ul>
